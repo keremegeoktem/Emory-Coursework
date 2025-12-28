@@ -1,3 +1,5 @@
 # Emory-Coursework
 ## This is a collection of Coursework I have worked on during my time finishing the Emory Undergraduate Computer Science Major.
-Note that any student who wants to use this needs to keep in mind the [Emory Honor Code](https://catalog.college.emory.edu/policies/honor-code.html)
+Multiple files or homework folders in general were lost to time, but the remaining ones are posted with explanations of what was covered and what was implemented.
+
+## Note that any student who wants to use this needs to keep in mind the [Emory Honor Code](https://catalog.college.emory.edu/policies/honor-code.html)
